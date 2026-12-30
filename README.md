@@ -243,6 +243,12 @@ Add your actual Excel screenshots here.
 
 </div>
 
+## 🎥 Video Walkthrough
+
+Watch the complete walkthrough and demonstration of the **Data Intelligence Dashboard** Excel project:
+
+- **Google Drive Video Link:** [Watch Project Video (`excel_final_project.mp4`)](https://drive.google.com/drive/folders/1El3-sV3SORguXsuEPHzdx_EceQPIjNy9?usp=sharing)
+
 ## ⚠️ Notes & Assumptions
 
 - PivotTables, Pivot Charts, Slicers and the Timeline are created inside Excel; steps are in the **Pivot and Setup Guide** sheet. Formula-based tables and charts cover the same analysis.
@@ -278,18 +284,3 @@ Add your actual Excel screenshots here.
 
 [![GitHub](https://img.shields.io/badge/GitHub-anghanshrey-black?style=for-the-badge&logo=github)](https://github.com/anghanshrey)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
-
-</div>
-
----
-
-<div align="center">
-
-### ⭐ If you like this project, give it a star!
-
-**Made with ❤️ using Microsoft Excel**
-
-<img src="https://img.shields.io/badge/Keep-Learning-blue?style=flat-square" alt="Keep Learning"/>
-
-</div>
